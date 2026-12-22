@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fests of Rungta International Skills University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Verdana, Arial, sans-serif; line-height: 1.6; background: #15102b; color: #f4f1ff; }
+    header { text-align: center; padding: 32px 16px; background: #b5122b; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 12px; background: #000; }
+    a { color: #ffd45c; }
+    main { max-width: 900px; margin: auto; padding: 16px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    figure { margin: 0; background: #261e47; padding: 8px; }
+    figure img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
+    footer { text-align: center; padding: 16px; background: #000; }
+    .collage { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 180px 180px; gap: 6px; max-width: 900px; margin: 20px auto 0; }
+    .collage img { width: 100%; height: 100%; min-height: 0; object-fit: cover; display: block; border: 3px solid #ffd45c; }
+    .collage img:first-child { grid-row: span 2; }
+    .fest-title { font-size: clamp(2.2rem, 9vw, 4.5rem); margin: 0; color: #ffd45c; letter-spacing: 4px; }
+    @media (max-width: 600px) { .collage { grid-template-rows: 120px 120px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="fest-title"><strong>RUNGTA FEST</strong></p>
+    <h1>Fests of Rungta International Skills University</h1>
+    <p>Prepared by Sachin, B.Tech First Year</p>
+    <div class="collage">
+      <img src="https://rungta.ac.in/wp-content/uploads/2026/04/GR_07318-wep-1-scaled-e1779183599954-1024x837.webp" alt="VYOM 2026 celebration">
+      <img src="https://rungta.ac.in/wp-content/uploads/2026/04/DJI_20260328213541_0181_D-300x169.jpg" alt="VYOM 2026 concert night">
+      <img src="https://rungta.ac.in/wp-content/uploads/2026/08/IMG_2749.webp" alt="UNNAYAN 2026 school fest">
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#photos">Photos</a>
+    <a href="#videos">Videos</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About the fests</h2>
+      <p><strong>VYOM</strong> is the annual techno-cultural fest, with technical, cultural, sports and literary events. <strong>RUVERSE TechFest 2026</strong> was held from 21 to 24 October 2026.</p>
+    </section>
+
+    <section id="photos">
+      <h2>Photo gallery</h2>
+      <div class="gallery">
+        <figure>
+          <img src="https://rungta.ac.in/wp-content/uploads/2026/04/GR_07318-wep-1-scaled-e1779183599954-1024x837.webp" alt="VYOM 2026 celebration">
+          <figcaption>VYOM 2026</figcaption>
+        </figure>
+        <figure>
+          <img src="https://rungta.ac.in/wp-content/uploads/2026/04/DJI_20260328213541_0181_D-300x169.jpg" alt="VYOM 2026 concert night">
+          <figcaption>VYOM 2026 concert night</figcaption>
+        </figure>
+        <figure>
+          <img src="https://rungta.ac.in/wp-content/uploads/2026/08/IMG_2749.webp" alt="UNNAYAN 2026 school fest">
+          <figcaption>UNNAYAN 2026 high school fest</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="videos">
+      <h2>Fest videos</h2>
+      <h3>VYOM 2025 anthem</h3>
+      <iframe src="https://www.youtube.com/embed/_ehhtxhUOME" title="VYOM 2025 anthem" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=_ehhtxhUOME" target="_blank" rel="noopener noreferrer">Watch the anthem on YouTube</a></p>
+      <h3>VYOM 2024</h3>
+      <iframe src="https://www.youtube.com/embed/gwIip7JiRn4" title="Rungta College fest VYOM 2024" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=gwIip7JiRn4" target="_blank" rel="noopener noreferrer">Watch VYOM 2024 on YouTube</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Photos: rungta.ac.in. Videos: YouTube.</p>
+  </footer>
+</body>
+</html>
